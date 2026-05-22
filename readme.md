@@ -32,5 +32,5 @@ Overall, the Speech Recognition System successfully demonstrates the implementat
 
 # OUTPUT
 
-![img](https://github.com/dotdevelepor/TASK1-TEXT-SUMMARIZATION-TOOL/blob/main/Screenshot%202026-05-22%20182808.png?raw=true)
+![img](https://github.com/dotdevelepor/TASK2-SPEECH-RECOGNITION-SYSTEM/blob/master/ss.png?raw=true)
 
